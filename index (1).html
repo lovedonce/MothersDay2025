@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="ta">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="அம்மாவுக்கு ஒரு இதய சிறப்பு அன்பு பரிசு — Happy Mother's Day" />
+  <title>அம்மா ❤️ — Happy Mother's Day</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Noto+Sans+Tamil:wght@300;400;600;700&family=Dancing+Script:wght@400;600&display=swap"
+    rel="stylesheet" />
+
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- SEO / OG -->
+  <meta property="og:title" content="அம்மா ❤️ Happy Mother's Day" />
+  <meta property="og:description" content="அம்மா என்பது ஒரு வார்த்தை அல்ல… அது ஒரு உலகம்" />
+  <meta name="theme-color" content="#120a10" />
+
+  <style>
+    /* ── PAGE-SPECIFIC INLINE STYLES ────────────────── */
+    /* Gallery card backgrounds */
+    .polaroid:nth-child(1) .polaroid-img {
+      background: linear-gradient(135deg, #3a0a28, #5c1a45);
+    }
+
+    .polaroid:nth-child(2) .polaroid-img {
+      background: linear-gradient(135deg, #1a0a30, #3b1a5c);
+    }
+
+    .polaroid:nth-child(3) .polaroid-img {
+      background: linear-gradient(135deg, #2a1510, #5c3020);
+    }
+
+    .polaroid:nth-child(4) .polaroid-img {
+      background: linear-gradient(135deg, #0a1a30, #1a3060);
+    }
+
+    .polaroid:nth-child(5) .polaroid-img {
+      background: linear-gradient(135deg, #1a2a10, #2a5020);
+    }
+
+    .polaroid:nth-child(6) .polaroid-img {
+      background: linear-gradient(135deg, #2a0a0a, #601a1a);
+    }
+
+    /* Polaroid overlay shimmer */
+    .polaroid-img::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, transparent 60%);
+    }
+
+    /* ── SECTION BG ACCENTS ─── */
+    #quotes::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 600px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, rgba(244, 163, 181, 0.3), transparent);
+    }
+
+    #gallery::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 80% 50%, rgba(201, 184, 232, 0.05) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    /* ── MOTHER SCENE SVG ─── */
+    .mother-scene-art {
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(600px, 100vw);
+      opacity: 0.12;
+      pointer-events: none;
+    }
+
+    /* Central decorative mandala */
+    .mandala {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: min(500px, 80vw);
+      opacity: 0.04;
+      pointer-events: none;
+      animation: mandalaRotate 80s linear infinite;
+    }
+
+    @keyframes mandalaRotate {
+      to {
+        transform: translate(-50%, -50%) rotate(360deg);
+      }
+    }
+
+    /* ── SCROLL INDICATOR ─── */
+    .scroll-indicator {
+      position: absolute;
+      bottom: 36px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      opacity: 0;
+      animation: fadeUp 1s ease 2.5s forwards;
+      cursor: none;
+    }
+
+    .scroll-text {
+      font-family: var(--ff-serif);
+      font-size: 0.65rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: rgba(244, 163, 181, 0.5);
+    }
+
+    .scroll-line {
+      width: 1px;
+      height: 40px;
+      background: linear-gradient(180deg, rgba(244, 163, 181, 0.5), transparent);
+      animation: scrollPulse 2s ease-in-out infinite;
+    }
+
+    @keyframes scrollPulse {
+
+      0%,
+      100% {
+        scaleY: 1;
+        opacity: 0.5;
+      }
+
+      50% {
+        scaleY: 1.2;
+        opacity: 1;
+      }
+    }
+
+    /* ── GALLERY SCENE ICONS ─── */
+    .mem-icon {
+      font-size: 3rem;
+      margin-bottom: 8px;
+      animation: iconFloat 4s ease-in-out infinite;
+    }
+
+    .mem-label {
+      font-family: var(--ff-script);
+      font-size: 0.8rem;
+      color: rgba(253, 240, 243, 0.7);
+      text-align: center;
+    }
+
+    @keyframes iconFloat {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-6px);
+      }
+    }
+
+    /* ── QUOTE SECTION HEADING DIVIDER ─── */
+    .ornament {
+      text-align: center;
+      color: rgba(244, 163, 181, 0.4);
+      font-size: 1.5rem;
+      margin: -40px 0 50px;
+      letter-spacing: 0.3em;
+    }
+
+    /* ── WRAP ─── */
+    .wrap {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ── CUSTOM CURSOR ─────────────────────────────── -->
+  <div class="cursor"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- ── PARTICLE CANVAS ───────────────────────────── -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- ── BACKGROUND MUSIC ──────────────────────────── -->
+  <audio id="bgMusic" loop preload="none">
+    <!--
+    REPLACE with your Tamil instrumental MP3 URL:
+    <source src="https://your-cdn.com/amma-instrumental.mp3" type="audio/mpeg" />
+
+    Recommended: Soft Tamil violin / piano instrumental
+    e.g. "Kannalanae" instrumental, "Thendral Vanthu" piano, "Amma" soft cover
+  -->
+    <source src="amma.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Music toggle -->
+  <button id="musicBtn" aria-label="Toggle music" title="Toggle music">
+    <svg viewBox="0 0 24 24" fill="rgba(244,163,181,0.5)" stroke="rgba(244,163,181,0.9)" stroke-width="1.8"
+      stroke-linecap="round">
+      <path d="M9 18V5l12-2v13" />
+      <circle cx="6" cy="18" r="3" />
+      <circle cx="18" cy="16" r="3" />
+    </svg>
+  </button>
+
+  <!-- ═══════════════════════════════════════════════════
+     LOADING SCREEN
+     ═══════════════════════════════════════════════════ -->
+  <div id="loader">
+    <div class="loader-heart">
+      <svg viewBox="0 0 100 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path
+          d="M50 85C50 85 5 55 5 28C5 14.2 15.2 4 29 4C36.8 4 44 7.8 50 14C56 7.8 63.2 4 71 4C84.8 4 95 14.2 95 28C95 55 50 85 50 85Z"
+          fill="url(#hg)" stroke="rgba(244,163,181,0.4)" stroke-width="1" />
+        <defs>
+          <linearGradient id="hg" x1="5" y1="4" x2="95" y2="85" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#f4a3b5" />
+            <stop offset="50%" stop-color="#e07090" />
+            <stop offset="100%" stop-color="#c9b8e8" />
+          </linearGradient>
+        </defs>
+      </svg>
+      <div class="loader-rings"></div>
+    </div>
+
+    <div class="loader-text">Loading Love for Amma ❤️</div>
+
+    <div class="loader-bar-wrap">
+      <div class="loader-bar"></div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════
+     HERO SECTION
+     ═══════════════════════════════════════════════════ -->
+  <section id="hero">
+    <div class="ambient-light ambient-1"></div>
+    <div class="ambient-light ambient-2"></div>
+    <div class="ambient-light ambient-3"></div>
+    <div class="hero-bg-glow"></div>
+
+    <!-- Decorative mandala -->
+    <svg class="mandala" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="200" cy="200" r="180" stroke="rgba(244,163,181,1)" stroke-width="0.5" />
+      <circle cx="200" cy="200" r="140" stroke="rgba(201,184,232,1)" stroke-width="0.5" />
+      <circle cx="200" cy="200" r="100" stroke="rgba(244,163,181,1)" stroke-width="0.5" />
+      <circle cx="200" cy="200" r="60" stroke="rgba(201,184,232,1)" stroke-width="0.5" />
+      <g stroke="rgba(244,163,181,0.6)" stroke-width="0.4">
+        <line x1="200" y1="20" x2="200" y2="380" />
+        <line x1="20" y1="200" x2="380" y2="200" />
+        <line x1="73" y1="73" x2="327" y2="327" />
+        <line x1="327" y1="73" x2="73" y2="327" />
+        <line x1="20" y1="127" x2="380" y2="273" />
+        <line x1="127" y1="20" x2="273" y2="380" />
+      </g>
+      <!-- Petals -->
+      <g fill="rgba(244,163,181,0.15)">
+        <ellipse cx="200" cy="90" rx="15" ry="35" transform="rotate(0 200 200)" />
+        <ellipse cx="200" cy="90" rx="15" ry="35" transform="rotate(45 200 200)" />
+        <ellipse cx="200" cy="90" rx="15" ry="35" transform="rotate(90 200 200)" />
+        <ellipse cx="200" cy="90" rx="15" ry="35" transform="rotate(135 200 200)" />
+        <ellipse cx="200" cy="90" rx="15" ry="35" transform="rotate(180 200 200)" />
+        <ellipse cx="200" cy="90" rx="15" ry="35" transform="rotate(225 200 200)" />
+        <ellipse cx="200" cy="90" rx="15" ry="35" transform="rotate(270 200 200)" />
+        <ellipse cx="200" cy="90" rx="15" ry="35" transform="rotate(315 200 200)" />
+      </g>
+    </svg>
+
+    <!-- Mother-child illustrated silhouette -->
+    <svg class="mother-scene-art" viewBox="0 0 600 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- Ground -->
+      <ellipse cx="300" cy="390" rx="250" ry="20" fill="rgba(244,163,181,0.1)" />
+      <!-- Child silhouette -->
+      <ellipse cx="240" cy="240" rx="22" ry="22" fill="rgba(244,163,181,0.6)" />
+      <path d="M240 262 Q220 310 218 360 L262 360 Q260 310 240 262Z" fill="rgba(244,163,181,0.5)" />
+      <path d="M222 280 Q200 290 205 310 Q215 305 222 295Z" fill="rgba(244,163,181,0.4)" />
+      <path d="M258 280 Q280 290 275 310 Q265 305 258 295Z" fill="rgba(244,163,181,0.4)" />
+      <!-- Mother silhouette -->
+      <ellipse cx="350" cy="200" rx="30" ry="30" fill="rgba(201,184,232,0.7)" />
+      <path d="M350 230 Q320 290 316 370 L384 370 Q380 290 350 230Z" fill="rgba(201,184,232,0.6)" />
+      <path d="M324 260 Q295 265 285 295 Q300 300 316 285Z" fill="rgba(201,184,232,0.5)" />
+      <path d="M376 260 Q405 265 415 295 Q400 300 384 285Z" fill="rgba(201,184,232,0.5)" />
+      <!-- Mother reaching to child -->
+      <path d="M322 270 Q280 290 262 310" stroke="rgba(201,184,232,0.5)" stroke-width="8" stroke-linecap="round" />
+      <!-- Holding hands glow -->
+      <circle cx="260" cy="312" r="12" fill="rgba(244,163,181,0.4)" />
+      <!-- Heart above them -->
+      <path
+        d="M295 140 C295 134 300 128 307 128 C314 128 320 134 320 140 C320 148 307 160 307 160 C307 160 295 148 295 140Z"
+        fill="rgba(244,163,181,0.5)" />
+      <!-- Flowers around -->
+      <circle cx="180" cy="375" r="8" fill="rgba(244,163,181,0.4)" />
+      <circle cx="420" cy="380" r="6" fill="rgba(201,184,232,0.4)" />
+      <circle cx="160" cy="360" r="5" fill="rgba(255,200,210,0.5)" />
+      <circle cx="440" cy="370" r="7" fill="rgba(244,163,181,0.3)" />
+    </svg>
+
+    <div class="hero-content">
+      <span class="hero-eyebrow">Happy Mother's Day</span>
+
+      <h1 class="hero-title">
+        அம்மா என்பது ஒரு வார்த்தை அல்ல…<br />அது ஒரு உலகம் ❤️
+      </h1>
+
+      <p class="hero-sub">
+        என்றும் என் வாழ்வின் முதல் காதல் நீயே அம்மா 💖
+      </p>
+
+      <a href="#quotes" class="hero-cta">
+        <span class="cta-heart">❤️</span>
+        With Love!
+      </a>
+    </div>
+
+    <div class="scroll-indicator">
+      <span class="scroll-text">Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+     QUOTES SECTION
+     ═══════════════════════════════════════════════════ -->
+  <section id="quotes">
+    <div class="wrap">
+      <p class="section-label" data-aos="fade-up">அம்மாவின் அன்பு</p>
+      <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">
+        இதயம் பேசுகிறது…
+      </h2>
+      <p class="ornament" data-aos="fade-up" data-aos-delay="150">✦ ✦ ✦</p>
+
+      <div class="quotes-grid">
+
+        <div class="quote-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="shine"></div>
+          <p class="quote-text">
+            என்றும் என்னை நேசிக்க ஓர் உயிர்…<br />
+            என்றும் உங்களை நேசிக்க நான்
+          </p>
+          <span class="quote-emoji">❤️</span>
+        </div>
+
+        <div class="quote-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="shine"></div>
+          <p class="quote-text">
+            என் முதல் காதலும்…<br />
+            என் கடைசி நம்பிக்கையும்…<br />
+            நீயே அம்மா !
+          </p>
+          <span class="quote-emoji">💖</span>
+        </div>
+
+        <div class="quote-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="shine"></div>
+          <p class="quote-text">
+            உங்கள் அன்பு மட்டுமே<br />
+            எந்த எதிர்பார்ப்பும் இல்லாத அன்பு
+          </p>
+          <span class="quote-emoji">✨</span>
+        </div>
+
+        <div class="quote-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="shine"></div>
+          <p class="quote-text">
+            என்றும் உங்கள் சிரிப்பை நாடி..<br />
+            என் இதயம் இயங்கும்!
+          </p>
+          <span class="quote-emoji">🌸</span>
+        </div>
+
+        <div class="quote-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="shine"></div>
+          <p class="quote-text">
+            என்றும் எங்கள் நலனை எதிர்ப் பாக்கும் நீங்கள்..<br />
+            உங்கள் நலனை எதிர்ப் பார்த்து நான்!
+          </p>
+          <span class="quote-emoji">💗</span>
+        </div>
+
+        <div class="quote-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="shine"></div>
+          <p class="quote-text">
+            இதுவரை என்னை பார்த்துக் கொண்டு உங்களை —<br />
+            நான் பார்த்து கொள்ளும் நேரம் வெகு தொலைவில் இல்லை!
+          </p>
+          <span class="quote-emoji">🙏</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+     MEMORY GALLERY
+     ═══════════════════════════════════════════════════ -->
+  <section id="gallery">
+    <div class="wrap">
+      <p class="section-label" data-aos="fade-up">நினைவுகள்</p>
+      <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">
+        அன்பின் தருணங்கள்
+      </h2>
+      <p class="ornament" data-aos="fade-up" data-aos-delay="150">✦ ✦ ✦</p>
+
+      <div class="gallery-grid">
+
+        <div class="polaroid" data-aos="fade-up" data-aos-delay="0">
+          <div class="polaroid-img polaroid-photo">
+            <img src="image.png" alt="அம்மாவோடு காலை" class="polaroid-real-img" />
+          </div>
+          <p class="polaroid-caption">Smile please !</p>
+        </div>
+
+        <div class="polaroid" data-aos="fade-up" data-aos-delay="80">
+          <div class="polaroid-img polaroid-photo">
+            <img src="image2.png" alt="கையால் பரிமாறும் சாப்பாடு" class="polaroid-real-img" />
+          </div>
+          <p class="polaroid-caption">Maattikittutaanga!</p>
+        </div>
+
+        <div class="polaroid" data-aos="fade-up" data-aos-delay="160">
+          <div class="polaroid-img polaroid-photo">
+            <img src="image3.png" alt="அவள் சிரிப்பு" class="polaroid-real-img" />
+          </div>
+          <p class="polaroid-caption">Ethu Seripuu!</p>
+        </div>
+
+        <div class="polaroid" data-aos="fade-up" data-aos-delay="240">
+          <div class="polaroid-img polaroid-photo">
+            <img src="image4.jpeg" alt="தாலாட்டு பாடல்கள்" class="polaroid-real-img" />
+          </div>
+          <p class="polaroid-caption">Made for each other!</p>
+        </div>
+
+        <div class="polaroid" data-aos="fade-up" data-aos-delay="80">
+          <div class="polaroid-img polaroid-photo">
+            <img src="image5.jpeg" alt="என் பாதுகாவ" class="polaroid-real-img" />
+          </div>
+          <p class="polaroid-caption">Style pose</p>
+        </div>
+
+        <div class="polaroid" data-aos="fade-up" data-aos-delay="160">
+          <div class="polaroid-img polaroid-photo">
+            <img src="image6.jpeg" alt="ஒரே ஒரு அம்மா" class="polaroid-real-img" />
+          </div>
+          <p class="polaroid-caption">Trenduu..!</p>
+        </div>
+
+        <div class="polaroid" data-aos="fade-up" data-aos-delay="240">
+          <div class="polaroid-img polaroid-photo">
+            <img src="image7.png" alt="என் அன்பு அம்மா" class="polaroid-real-img" />
+          </div>
+          <p class="polaroid-caption">Enga Parunga!</p>
+        </div>
+
+        <div class="polaroid" data-aos="fade-up" data-aos-delay="320">
+          <div class="polaroid-img polaroid-photo polaroid-gif">
+            <img src="image.gif" alt="அம்மாவோடு தருணங்கள்" class="polaroid-real-img" />
+          </div>
+          <p class="polaroid-caption">Ethu Danceu!</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+     LOVE LETTER
+     ═══════════════════════════════════════════════════ -->
+  <section id="letter">
+    <div class="letter-wrap" data-aos="fade-up">
+      <div class="letter-seal">💌</div>
+      <h2 class="letter-heading">அம்மாவுக்கு ஒரு சிறிய கடிதம்</h2>
+      <div class="letter-line"></div>
+
+      <div class="letter-body">
+        <p id="typewriter" data-text="அன்பான அம்மாவுக்கு,
+
+நீங்கள் இல்லாமல் நான் இல்லை. நீங்கள் அங்கிருந்தாலும் உங்கள் உயிர் என் அருகில் இருப்பதை அறிவேன். நம் உழைப்பை என்ன யாரும் இல்லை என்று ஒரு போதும் எண்ண வேண்டாம். 
+
+நான் உங்கள் கடின உழைப்பை அறிந்தவன். நான் கட்டும் சண்டையிலும் ஓர் உரிமை உண்டு நீங்கள் சொல்லும் வேண்டாமிலும் ஓர் உரிமை உண்டு, 
+
+என் சண்டையாலோ அல்லது உங்கள் வேண்டாம்மாலோ நம்மை பிரிக்க முடியாது. நான் உங்களை என்றும் மறந்ததில்லை.
+
+ஆயிரம் முறை காயப்படுத்தினாலும், பலமுறை முகம் சுளித்தாலும், பாசத்தை மட்டும் காட்டும் உங்களுக்கு,
+
+உரிமையுடன் சண்டை கட்டும் அன்பு மகன் நான் எழுதிக் கொள்வது...
+
+Love You Forever! ❤️"></p>
+      </div>
+
+      <div class="letter-line"></div>
+      <span class="letter-sign">— உங்கள் மகன், அன்போடு 💖</span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+     FINALE SECTION
+     ═══════════════════════════════════════════════════ -->
+  <section id="finale">
+    <div class="finale-glow"></div>
+    <div class="ambient-light ambient-1" style="top:10%;left:20%;"></div>
+    <div class="ambient-light ambient-2" style="bottom:20%;right:15%;"></div>
+
+    <div class="finale-content">
+      <p class="finale-sub">எனது முதல் உலகம்</p>
+      <h2 class="finale-title">Happy Mother's Day</h2>
+      <p class="finale-amma">அம்மா ❤️</p>
+      <div class="finale-hearts">❤️ 💖 🌸 💕 ✨</div>
+    </div>
+
+    <!-- Decorative rings -->
+    <svg style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:0.03;"
+      viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice">
+      <circle cx="50" cy="50" r="40" stroke="rgba(244,163,181,1)" stroke-width="0.2" fill="none" />
+      <circle cx="50" cy="50" r="30" stroke="rgba(201,184,232,1)" stroke-width="0.2" fill="none" />
+      <circle cx="50" cy="50" r="20" stroke="rgba(244,163,181,1)" stroke-width="0.2" fill="none" />
+    </svg>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+     FOOTER
+     ═══════════════════════════════════════════════════ -->
+  <footer>
+    <p class="footer-text">Made with ❤️ for Amma</p>
+    <p class="footer-copy">© 2026 — Forever in your love</p>
+  </footer>
+
+  <!-- ── SCRIPTS ────────────────────────────────────── -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+
+</html>
